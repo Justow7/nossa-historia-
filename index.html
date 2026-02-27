@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Ingrid ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay">
+        <div class="entrada-conteúdo">
+            <h1>Para o meu amor...</h1>
+            <p>Clique no botão para abrir</p>
+            <button onclick="começarSite()" id="btn-entrar">❤️</button>
+        </div>
+    </div>
+
+    <div class="progresso-bar" id="barra"></div>
+
+    <section class="momento">
+        <div class="conteudo">
+            <h1>Nossa <span class="destaque-vermelho">História</span></h1>
+            <p class="texto-animado" data-texto="E o nosso amor nasceu..."> </p>
+        </div>
+    </section>
+
+    <section class="momento declaracao-especial">
+        <div class="moldura-texto">
+            <div class="conteudo-declaracao">
+                <p class="texto-animado" data-texto="Como você sabe amor, antes de você eu era triste, instável, e você foi como uma luz, que me trouxe maturidade e felicidade. Você me dá vontade de viver e me tornar alguém melhor, de estudar para ser bem sucedido. Você me motiva e me mantém de pé. Sou grato por você ter me escolhido, e espero que me permita continuar sendo seu namorado até a eternidade!"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="momento">
+        <div class="conteudo">
+            <h1>O Primeiro <span class="destaque-vermelho">Encontro</span></h1>
+            <p class="texto-animado" data-texto="E eu não esperava conhecer o amor da minha vida naquele dia... 15/06/2025"> </p>
+        </div>
+    </section>
+
+    <section class="momento">
+        <div class="conteudo">
+            <h1>Nosso Começo ✨</h1>
+            <img src="img/foto1.jpeg" alt="Nossa Foto" class="foto-casal">
+            <p class="texto-animado" data-texto="E você me fez feliz de novo!"> </p>
+        </div>
+    </section>
+
+    <section class="momento">
+        <div class="conteudo">
+            <h1>Momentos <span class="destaque-vermelho">Inesquecíveis</span></h1>
+            <img src="img/foto2.jpeg" alt="Foto 2" class="foto-casal">
+            <p class="texto-animado" data-texto="Cada segundo ao seu lado é um presente que eu guardo no peito."></p>
+        </div>
+    </section>
+
+    <section class="momento">
+        <div class="conteudo">
+            <h1>Nosso <span class="destaque-vermelho">Sorriso</span></h1>
+            <video id="video-momento" class="foto-casal" loop muted playsinline>
+                <source src="video/momento.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video> 
+            <p class="texto-animado" data-texto="O seu sorriso é, com certeza, o meu lugar favorito no mundo."></p>
+        </div>
+    </section>
+
+    <section class="momento declaracao-especial">
+        <div class="moldura-texto">
+            <div class="conteudo-declaracao">
+                <p class="texto-animado" data-texto="Eu e você vamos ter nossa casa, nosso carro, e realizar todos os nossos sonhos juntos. Você realizou o meu sonho de ser amado de verdade. Obrigado por isso minha russinha, te amo! Quero te ajudar a resolver seus problemas e te deixar tranquila, consciente de que estou aqui para você."></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="momento">
+        <div class="conteudo">
+            <h1>Cumplicidade <span class="destaque-vermelho">& Amor</span></h1>
+            <img src="img/foto4.jpeg" alt="Foto 4" class="foto-casal">
+            <p class="texto-animado" data-texto="Obrigado por ser minha melhor amiga e meu amor, tudo ao mesmo tempo."></p>
+        </div>
+    </section>
+
+    <section class="momento declaracao-especial">
+        <div class="moldura-texto">
+            <span class="detalhe-topo">❤</span>
+            <div class="conteudo-declaracao">
+                <h1>Para a minha <span class="destaque-vermelho">Ingrid</span></h1>
+                <p class="texto-animado-lento" data-texto="Dizem que o tempo não para, mas quando eu olho para você, parece que tudo ao redor perde a pressa. Lembrar de cada risada me faz ter certeza de que encontrei meu lugar no mundo. Você é minha paz e a melhor parte do meu dia. Eu te amo daqui até a eternidade!"></p>
+            </div>
+            <span class="detalhe-baixo">❤</span>
+        </div>
+    </section>
+
+    <section class="momento">
+        <div class="conteudo">
+            <h1>Para <span class="destaque-vermelho">Sempre</span></h1>
+            <img src="img/foto5.jpeg" alt="Foto 5" class="foto-casal">
+            <p class="texto-animado" data-texto="Isso é só o começo da nossa história. Eu te amo muito!"></p>
+        </div>
+    </section>
+
+    <div id="player-musica">
+        <button onclick="toggleMusica()" id="btn-musica">🎵</button>
+        <audio id="musica-tema" loop>
+            <source src="audio/musica.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
